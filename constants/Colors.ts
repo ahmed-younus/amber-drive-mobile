@@ -1,19 +1,68 @@
-const tintColorLight = '#2f95dc';
-const tintColorDark = '#fff';
-
-export default {
-  light: {
-    text: '#000',
-    background: '#fff',
-    tint: tintColorLight,
-    tabIconDefault: '#ccc',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#fff',
-    background: '#000',
-    tint: tintColorDark,
-    tabIconDefault: '#ccc',
-    tabIconSelected: tintColorDark,
-  },
+export const Colors = {
+  primary: '#c8872b',
+  primaryLight: '#e6a848',
+  primaryDark: '#a06e1f',
+  background: '#f5f5f7',
+  card: '#ffffff',
+  text: '#1a1a2e',
+  textSecondary: '#6b7280',
+  textMuted: '#9ca3af',
+  border: '#e5e7eb',
+  borderLight: '#f3f4f6',
+  success: '#10b981',
+  successBg: '#ecfdf5',
+  danger: '#ef4444',
+  dangerBg: '#fef2f2',
+  warning: '#f59e0b',
+  warningBg: '#fffbeb',
+  info: '#3b82f6',
+  infoBg: '#eff6ff',
+  violet: '#8b5cf6',
+  violetBg: '#f5f3ff',
+  white: '#ffffff',
+  black: '#000000',
+  overlay: 'rgba(0,0,0,0.5)',
+  glass: 'rgba(255,255,255,0.85)',
+  tabBar: '#ffffff',
+  tabBarInactive: '#9ca3af',
 };
+
+export const StatusColors: Record<string, { bg: string; text: string }> = {
+  draft: { bg: '#fef3c7', text: '#92400e' },
+  sent: { bg: '#dbeafe', text: '#1e40af' },
+  confirmed: { bg: '#d1fae5', text: '#065f46' },
+  cancelled: { bg: '#fee2e2', text: '#991b1b' },
+  active: { bg: '#d1fae5', text: '#065f46' },
+  archived: { bg: '#f3f4f6', text: '#6b7280' },
+};
+
+export const Shadows = {
+  sm: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 2,
+    elevation: 1,
+  },
+  md: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 8,
+    elevation: 3,
+  },
+  lg: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.1,
+    shadowRadius: 16,
+    elevation: 5,
+  },
+  amber: {
+    shadowColor: '#c8872b',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 12,
+    elevation: 5,
+  },
+} as const;
